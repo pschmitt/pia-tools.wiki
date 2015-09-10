@@ -20,3 +20,4 @@ git checkout aur
 git cherry-pick e23828f
 git push aur aur:master
 ```
+Please bear in mind that the `aur` branch should hold no files other than `PKGBUILD`, `.SRCINFO` and `pia-tools.install`.
